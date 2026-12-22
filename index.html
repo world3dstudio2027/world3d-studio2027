@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resin Art Studio | Figuras pintadas a mano</title>
+<style>
+:root {
+  --bg: #111111;
+  --panel: #1b1b1b;
+  --gold: #c9a66b;
+  --white: #f5f1e9;
+  --muted: #aaa39a;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--white);
+  font-family: Arial, sans-serif;
+}
+header {
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+  position: sticky;
+  top: 0;
+  background: #111111ee;
+  z-index: 10;
+}
+.logo {
+  color: var(--gold);
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+nav { display: flex; gap: 25px; }
+nav a {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 14px;
+}
+nav a:hover { color: var(--gold); }
+.hero {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 20px;
+  background:
+    linear-gradient(#0009,#000b),
+    url("imagenes/portada.jpg") center/cover;
+}
+.hero-content { max-width: 750px; }
+.hero h1 {
+  font-size: clamp(38px, 7vw, 72px);
+  margin: 0 0 20px;
+  letter-spacing: 3px;
+}
+.hero h1 span { color: var(--gold); }
+.hero p {
+  color: #ddd;
+  font-size: 18px;
+  line-height: 1.7;
+}
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 28px;
+  background: var(--gold);
+  color: #111;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 3px;
+}
+section { padding: 85px 8%; }
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+.section-title h2 {
+  font-size: 34px;
+  letter-spacing: 2px;
+}
+.section-title p { color: var(--muted); }
+.gold-line {
+  width: 65px;
+  height: 3px;
+  background: var(--gold);
+  margin: 18px auto;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+  gap: 22px;
+}
+.figure {
+  background: var(--panel);
+  border: 1px solid #303030;
+  overflow: hidden;
+  transition: .3s;
+}
+.figure:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+}
+.figure img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+.figure-info { padding: 18px; }
+.figure-info h3 {
+  color: var(--gold);
+  margin: 0 0 8px;
+}
+.figure-info p {
+  color: var(--muted);
+  font-size: 14px;
+}
+.about {
+  background: #191919;
+  text-align: center;
+}
+.about-content {
+  max-width: 750px;
+  margin: auto;
+  color: #ccc;
+  line-height: 1.9;
+  font-size: 17px;
+}
+.contact {
+  text-align: center;
+}
+.contact p {
+  color: var(--muted);
+  line-height: 1.8;
+}
+.contact-links {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+footer {
+  padding: 30px;
+  text-align: center;
+  border-top: 1px solid #333;
+  color: var(--muted);
+  font-size: 13px;
+}
+@media(max-width:650px) {
+  header { flex-direction: column; gap: 18px; }
+  nav { gap: 14px; flex-wrap: wrap; justify-content: center; }
+  nav a { font-size: 12px; }
+  section { padding: 65px 6%; }
+  .hero { min-height: 480px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">RESIN ART STUDIO</div>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#galeria">Galería</a>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <h1>EL ARTE DE <span>PINTAR</span></h1>
+    <p>
+      Figuras de resina 3D pintadas a mano.
+      Cada pieza es única, creada con dedicación,
+      paciencia y pasión por los detalles.
+    </p>
+    <a class="btn" href="#galeria">DESCUBRE MIS TRABAJOS</a>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="section-title">
+    <h2>MI GALERÍA</h2>
+    <div class="gold-line"></div>
+    <p>Una selección de mis trabajos y creaciones.</p>
+  </div>
+
+  <div class="gallery">
+    <article class="figure">
+      <img src="imagenes/figura-1.jpg" alt="Figura pintada 1">
+      <div class="figure-info">
+        <h3>Creación número 01</h3>
+        <p>Figura de resina pintada a mano.</p>
+      </div>
+    </article>
+
+    <article class="figure">
+      <img src="imagenes/figura-2.jpg" alt="Figura pintada 2">
+      <div class="figure-info">
+        <h3>Creación número 02</h3>
+        <p>Trabajo de pintura y detalles.</p>
+      </div>
+    </article>
+
+    <article class="figure">
+      <img src="imagenes/figura-3.jpg" alt="Figura pintada 3">
+      <div class="figure-info">
+        <h3>Creación número 03</h3>
+        <p>Acabados y colores personalizados.</p>
+      </div>
+    </article>
+
+    <article class="figure">
+      <img src="imagenes/figura-4.jpg" alt="Figura pintada 4">
+      <div class="figure-info">
+        <h3>Creación número 04</h3>
+        <p>Otra de mis piezas especiales.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="about" id="sobre-mi">
+  <div class="section-title">
+    <h2>SOBRE MÍ</h2>
+    <div class="gold-line"></div>
+  </div>
+  <div class="about-content">
+    <p>
+      Bienvenido a mi pequeño rincón artístico.
+      Me apasiona el mundo de las figuras de resina 3D
+      y la pintura de miniaturas.
+    </p>
+    <p>
+      Cada figura es una oportunidad para experimentar
+      con colores, luces, sombras y pequeños detalles.
+      Mi objetivo es dar vida a cada pieza y convertirla
+      en algo especial.
+    </p>
+  </div>
+</section>
+
+<section class="contact" id="contacto">
+  <div class="section-title">
+    <h2>¿HABLAMOS?</h2>
+    <div class="gold-line"></div>
+    <p>¿Te gusta alguno de mis trabajos?</p>
+  </div>
+  <p>
+    Si quieres información, consultar un encargo
+    o simplemente contactar conmigo, estaré encantado
+    de escucharte.
+  </p>
+  <div class="contact-links">
+    <a class="btn" href="mailto:TUEMAIL@ejemplo.com">
+      ESCRÍBEME UN EMAIL
+    </a>
+    <a class="btn" href="https://wa.me/TUNUMERODETELEFONO">
+      CONTACTAR POR WHATSAPP
+    </a>
+  </div>
+</section>
+
+<footer>
+  © 2026 RESIN ART STUDIO · Figuras pintadas a mano
+</footer>
+
+</body>
+</html>
